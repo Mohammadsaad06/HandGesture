@@ -1,0 +1,5 @@
+opencv-python
+medipipe
+pyautogui
+pynput
+numpy
